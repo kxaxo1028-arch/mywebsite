@@ -1,0 +1,73 @@
+#container{
+    width: 1000px;
+    margin: 0 auto;
+}
+
+h1{
+    font-family: "微軟正黑體", sans-serif;
+    font-size: 28pt;
+}
+
+.classroom{
+    font-size: 20pt;
+    font-weight: bold;
+    color: blue;
+}
+
+.about{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24pt;
+    border-left: 10px solid;
+    border-color: cadetblue;
+    padding-left: 10px;
+}
+
+.aboutcontent{
+    line-height: 2em;
+}
+
+.pic{
+    margin-top: 50px;
+    margin-left: 275px;
+    margin-bottom: 50px;
+}
+
+.schoollink{
+    border-bottom: 5px dotted;
+    padding-bottom: 50px;
+}
+
+table{
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td{
+    border: 1px solid rgb(0, 255, 204) ;
+}
+
+th, td{
+    padding: 10px;
+}
+
+.iconlist{
+    list-style-image: url(IMG_5033.jpg);
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.iconlist li{
+    position: relative;
+    padding-left: 28px;
+    line-height: 1.6;
+}
+
+.iconlist li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.4em;
+    width: 16px;
+    height: 16px;
+    background-image: url(IMG_5033.jpg) no-repeat center/contain;
+}
